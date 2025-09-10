@@ -1,0 +1,111 @@
+Got it 👍 You want to create an HTML timetable using code. Let me give you a simple example step by step:
+
+
+---
+
+🖥 Example: HTML Timetable Code
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Time Table</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin: 20px;
+    }
+    table {
+      border-collapse: collapse;
+      width: 100%;
+    }
+    th, td {
+      border: 1px solid black;
+      padding: 10px;
+      text-align: center;
+    }
+    th {
+      background-color: #f2f2f2;
+    }
+    tr:nth-child(even) {
+      background-color: #f9f9f9;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>School Time Table</h2>
+
+  <table>
+    <tr>
+      <th>Time</th>
+      <th>Monday</th>
+      <th>Tuesday</th>
+      <th>Wednesday</th>
+      <th>Thursday</th>
+      <th>Friday</th>
+    </tr>
+    <tr>
+      <td>9:00 - 10:00</td>
+      <td>Math</td>
+      <td>English</td>
+      <td>Science</td>
+      <td>History</td>
+      <td>Computer</td>
+    </tr>
+    <tr>
+      <td>10:00 - 11:00</td>
+      <td>Science</td>
+      <td>Math</td>
+      <td>English</td>
+      <td>Geography</td>
+      <td>Sports</td>
+    </tr>
+    <tr>
+      <td>11:00 - 11:15</td>
+      <td colspan="5">Break</td>
+    </tr>
+    <tr>
+      <td>11:15 - 12:15</td>
+      <td>History</td>
+      <td>Science</td>
+      <td>Computer</td>
+      <td>Math</td>
+      <td>English</td>
+    </tr>
+    <tr>
+      <td>12:15 - 1:15</td>
+      <td>Computer</td>
+      <td>Sports</td>
+      <td>Math</td>
+      <td>Science</td>
+      <td>History</td>
+    </tr>
+  </table>
+
+</body>
+</html>
+
+
+---
+
+✅ How this works:
+
+<table> → creates the timetable.
+
+<tr> → table row.
+
+<th> → table heading (like days of the week).
+
+<td> → table data (subjects).
+
+colspan="5" → merges 5 columns (used for "Break").
+
+
+
+---
+
+Do you want me to make the timetable look colorful (with different subject colors) or keep it simple black-and-white?
+
